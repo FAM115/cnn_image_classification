@@ -121,7 +121,7 @@ Source: Josh Starmer (2021)
 
 *< your response >*
 
-> Falls du weiter in die CNN-Welt eintauchen willst, haben wir zwei weitere Referenzen bereitgestellt: [Trask (2019), p. 177-185](./_literature/2019%20-%20Trask.pdf) and/or [Géron (2022), p. 479-536](./Literatur/2022%20-%20Geron.pdf). In den Modulen 2-3 kommen CNNs zur Image Classification zum Einsatz.
+> Falls du weiter in die CNN-Welt eintauchen willst, haben wir zwei weitere Referenzen bereitgestellt: [Trask (2019), p. 177-185](./_literature/2019%20-%20Trask.pdf) and/or [Géron (2022), p. 479-536](./_literature/2022%20-%20Geron.pdf). In den Modulen 2-3 kommen CNNs zur Image Classification zum Einsatz.
 
 ---
 
