@@ -1,4 +1,6 @@
 # Statistisches Lernen 2 - Workshop
+
+video: https://www.youtube.com/watch?v=HGwBXDKFk9I
 ## Topic: Computer Vision for soil type image classification
 ### Workshop-Team:
 - Granitzer Andreas
